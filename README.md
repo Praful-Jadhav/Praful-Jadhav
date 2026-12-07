@@ -1,111 +1,77 @@
 # Praful Sushil Jadhav
 
-**Business Operations & Systems | Business Analysis | Technology-enabled Execution**
+**Business Systems & Implementation | Business Process Analysis | Technology Operations**
 
-I work at the boundary between **business problems, operational workflows and technical systems**: understanding how work currently happens, clarifying requirements, documenting dependencies, coordinating people and systems, and supporting practical execution.
+I connect business requirements with operational workflows and technical delivery. My background combines ERP workflow coordination, R&D support, program operations, technical operations, and founder-led digital service delivery.
 
-> **Business problem → analysis → system thinking → technology → better execution**
+My focus is understanding how work happens today, clarifying what the business needs, documenting requirements and process dependencies, coordinating the people involved, and helping teams move toward a workable implementation.
 
-## What I do
+**Based in Pune, India · Open to India-wide remote roles and Pune hybrid opportunities with a practical, limited on-site schedule.**
 
-| Area | Evidence / capability |
+## Target roles
+
+- Implementation Analyst / Associate Implementation Consultant
+- Business Systems Analyst
+- ERP / CRM Functional Support and Implementation Coordination
+- Business Process Analyst
+- Business Operations / Process Analyst
+- Solutions Delivery / Project Operations Analyst
+
+I am most interested in B2B SaaS, business software, ERP/CRM, fintech and technology-enabled operations. My role direction is implementation and business systems rather than code-first software engineering, quota-carrying sales or data-entry work.
+
+## What I bring
+
+| Capability | Evidence-led scope |
 |---|---|
-| **Business Analysis** | Problem definition, requirements, stakeholder thinking, decision support |
-| **Systems Analysis** | Capability mapping, workflows, dependencies, system boundaries, trade-offs |
-| **Operations** | Workflow understanding, process coordination, operational tracking and execution support |
-| **Technology** | Technical foundation, databases and APIs concepts, system boundaries, integrations and feasibility |
-| **Automation** | Workflow automation, AI-assisted processes, n8n and integration patterns |
-| **Documentation** | Analysis, decision records, system documentation, implementation plans |
+| **Business and process understanding** | Requirements clarification, workflow mapping support, process documentation and operational coordination |
+| **Implementation and delivery** | Issue tracking, validation follow-up, handover support, status communication and stakeholder coordination |
+| **Technology operations** | Practical IT infrastructure, hardware/software troubleshooting and user-facing technical support exposure |
+| **Systems analysis** | Capability mapping, dependency and boundary analysis, trade-off assessment and phased implementation reasoning |
+| **Client-facing execution** | One founder-led paid website and Google Business Profile delivery, with client identity and performance outcomes kept private |
+| **Technical foundation** | B.Tech CSE (AI/ML), plus project exposure in TypeScript, APIs, databases, Git/GitHub and automation concepts |
 
-## Proof of work
+## Selected proof of work
 
-The public portfolio is deliberately small, but each repository has a specific job.
+### 01 — Business and Technology Analysis
 
-### 01 — Business & Technology Analysis
-
-**What it proves:** structured analysis, requirements thinking, architecture reasoning, process and systems thinking.
-
-The repository already contains a substantive architecture analysis derived from a historical modular systems project, including capability boundaries across domain, identity, authorization, data, AI, automation, APIs, governance, and quality.
+A documented analysis of a historical modular application framework, covering capability boundaries, dependencies, coupling and governance risks. The work informed a narrower, phased implementation direction.
 
 → [Research-Business_analysis](https://github.com/Praful-Jadhav/Research-Business_analysis)
 
 ### 02 — Openmind
 
-**What it proves:** deeper technical capability through one coherent open-source engineering project.
-
-Openmind currently demonstrates a provider-neutral TypeScript connection registry with validation, capability normalisation, lookup, lifecycle operations and automated tests. The current increment is implemented and locally tested; it is not presented as deployed or production-validated.
+A provider-neutral TypeScript connection registry with validation, capability normalisation, lookup, duplicate-registration protection, lifecycle operations and automated tests. The current increment has been locally tested; it is not presented as deployed or production-validated.
 
 → [Project-Openmind](https://github.com/Praful-Jadhav/Project-Openmind)
 
 ### 03 — Professional Portfolio
 
-**What it proves:** ability to communicate technical and business work clearly to different audiences through case studies and evidence.
+Selected case studies and artifacts that show the reasoning, scope and evidence behind the work.
 
 → [Project-Portfolio](https://github.com/Praful-Jadhav/Project-Portfolio)
 
-### 04 — Profile
+## Experience themes
 
-This repository is the profile itself: professional positioning, navigation, and context for the evidence above.
+- **Adroit Engineering — Research & Development Officer Intern (Nov 2024–Aug 2025):** ERP workflow coordination, process mapping support, validation tracking, documentation and stakeholder updates.
+- **Hightech / operations and training assignments (2025–2026):** program coordination, scheduling, resource follow-up, user/learner support and operating records. Exact employer relationship and chronology are not presented as continuous employment.
+- **Technical operations (from Jul 2026):** practical technology operations and IT support exposure. Formal designation and employing entity are withheld from this public summary until checked against current employment records.
+- **IGM Computers — earlier part-time technical support and training during studies:** system setup, troubleshooting, lab support and learner guidance.
 
-## How I work
+## Education
 
-I start with the problem rather than the technology.
+- **B.Tech, Computer Science & Engineering (CSE — AI/ML), completed 2026**
+- **Diploma, Computer Engineering, 2020–2023**
 
-**Context → problem → current state → requirements → options → trade-offs → recommendation → execution → validation**
+## How I approach work
 
-My technical background helps me understand feasibility and communicate with engineers. My primary professional value is **connecting business needs with technology and execution**.
+**Context → current state → requirements → options and trade-offs → recommendation → coordination → validation.**
 
-## Professional direction
-
-**Primary:** Business Operations / Business Analysis
-
-**Adjacent:** Business Systems / Implementation · Operations Analysis · Solutions Delivery / Project Coordination
-
-**Long term:** entrepreneurship, ownership, and building technology-enabled businesses.
-
-The market-facing role does not replace the underlying identity. It translates the same business, systems and execution orientation into value an organisation can hire for. The full owner profile remains private; this repository is a deliberately limited public presentation.
-
-## Education and technical foundation
-
-**B.Tech, Computer Science & Engineering (CSE — AI/ML), completed 2026.**
-
-**Python · JavaScript · TypeScript · SQL · REST APIs · React · Next.js · Node.js · Git · GitHub · Docker · Databases · AI applications · Workflow automation · n8n**
-
-I am **not positioning myself as a code-first software engineer**. I use technical fluency to analyse systems, assess feasibility, work across business and engineering contexts, and design practical solutions.
+I start with the business problem rather than the tool. My technical foundation helps me understand feasibility and communicate with technical teams; my primary professional focus is business systems, implementation and execution.
 
 ## Evidence standard
 
-A public claim should be traceable to reality.
-
-I distinguish between:
-
-- **Observed** — supported by available evidence
-- **Assumed** — not yet verified
-- **Proposed** — design or recommendation
-- **Implemented** — working code exists
-- **Tested** — defined tests have been executed
-- **Validated** — evidence supports the stated result
-
-No invented users, revenue, production scale, adoption, security guarantees, or business impact.
-
-## Why this profile is intentionally small
-
-I have a large historical project corpus. It is valuable as **research, evidence, reusable engineering, patterns, and lessons learned** — not as a reason to publish dozens of repositories with overlapping names and weak proof.
-
-The public portfolio follows:
-
-**less noise → clearer signal → easier evaluation → stronger credibility**
-
-## For visitors
-
-**Recruiter / hiring manager:** start with the Proof of Work section and the analysis repository.
-
-**Business / operations leader:** follow the problem, requirements, decisions, and practical value.
-
-**Engineer / architect:** inspect Openmind for architecture, source code, tests, security, deployment, and trade-offs.
-
-**Senior authority:** evaluate the evidence chain and decision quality rather than the amount of technology listed.
+I distinguish between what is observed, proposed, implemented, tested and validated. A repository proves that an artifact exists—not commercial adoption, production scale or business impact. I do not publish invented users, revenue, performance percentages or unsupported seniority.
 
 ---
 
-**Principle:** preserve the reality, improve the signal, and build only what the evidence requires.
+**Principle:** clear requirements, dependable execution, visible proof.

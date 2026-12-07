@@ -1,8 +1,8 @@
-# Praful Jadhav
+# Praful Sushil Jadhav
 
-**Technical / Business Systems Analyst** focused on **business operations, systems analysis, process improvement, technology, AI, and automation**.
+**Business Operations & Systems | Business Analysis | Technology-enabled Execution**
 
-I work on the boundary between **business problems and technical systems**: understanding the problem, structuring requirements, analysing workflows and dependencies, evaluating technology, and turning decisions into practical execution paths.
+I work at the boundary between **business problems, operational workflows and technical systems**: understanding how work currently happens, clarifying requirements, documenting dependencies, coordinating people and systems, and supporting practical execution.
 
 > **Business problem → analysis → system thinking → technology → better execution**
 
@@ -12,8 +12,8 @@ I work on the boundary between **business problems and technical systems**: unde
 |---|---|
 | **Business Analysis** | Problem definition, requirements, stakeholder thinking, decision support |
 | **Systems Analysis** | Capability mapping, workflows, dependencies, system boundaries, trade-offs |
-| **Operations** | Process improvement, workflow design, operational efficiency, automation opportunities |
-| **Technology** | APIs, databases, architecture, AI systems, integrations, technical feasibility |
+| **Operations** | Workflow understanding, process coordination, operational tracking and execution support |
+| **Technology** | Technical foundation, databases and APIs concepts, system boundaries, integrations and feasibility |
 | **Automation** | Workflow automation, AI-assisted processes, n8n and integration patterns |
 | **Documentation** | Analysis, decision records, system documentation, implementation plans |
 
@@ -33,7 +33,7 @@ The repository already contains a substantive architecture analysis derived from
 
 **What it proves:** deeper technical capability through one coherent open-source engineering project.
 
-Openmind is where architecture, implementation, APIs, data, security, AI, automation, testing, deployment, and engineering judgment are consolidated when they genuinely belong to the project.
+Openmind currently demonstrates a provider-neutral TypeScript connection registry with validation, capability normalisation, lookup, lifecycle operations and automated tests. The current increment is implemented and locally tested; it is not presented as deployed or production-validated.
 
 → [Project-Openmind](https://github.com/Praful-Jadhav/Project-Openmind)
 
@@ -57,15 +57,17 @@ My technical background helps me understand feasibility and communicate with eng
 
 ## Professional direction
 
-**Primary:** Technical / Business Systems Analyst
+**Primary:** Business Operations / Business Analysis
 
-**Adjacent:** Business Analyst — Systems / Operations · Product Analyst · Solutions Consultant / Associate Solutions Architect · Operations Strategy Analyst
+**Adjacent:** Business Systems / Implementation · Operations Analysis · Solutions Delivery / Project Coordination
 
 **Long term:** entrepreneurship, ownership, and building technology-enabled businesses.
 
-The market-facing role does not replace the underlying identity. It translates the same systems and entrepreneurial thinking into value an organisation can hire for.
+The market-facing role does not replace the underlying identity. It translates the same business, systems and execution orientation into value an organisation can hire for. The full owner profile remains private; this repository is a deliberately limited public presentation.
 
-## Technical foundation
+## Education and technical foundation
+
+**B.Tech, Computer Science & Engineering (CSE — AI/ML), completed 2026.**
 
 **Python · JavaScript · TypeScript · SQL · REST APIs · React · Next.js · Node.js · Git · GitHub · Docker · Databases · AI applications · Workflow automation · n8n**
 

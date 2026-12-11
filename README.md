@@ -1,6 +1,6 @@
 # Praful Sushil Jadhav
 
-**Business Operations & Technology Implementation | Cross-Functional Coordination | Business Systems**
+**Business Operations & Technology Implementation | Business Systems & Cross-Functional Delivery**
 
 Pune, Maharashtra, India · [Professional email](mailto:prafuljadhav701@gmail.com) · [LinkedIn](https://linkedin.com/in/praful-jadhav-882a4b215)
 
